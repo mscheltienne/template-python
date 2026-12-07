@@ -633,11 +633,11 @@ wheels = [
 
 [[package]]
 name = "intersphinx-registry"
-version = "0.2611.10"
+version = "0.2612.2"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/89/ef/0c4d5a751be69bad95055c9705d92f8a1458ec3e8071e23de4c2cf75b52f/intersphinx_registry-0.2611.10.tar.gz", hash = "sha256:f161a548cd88706a0bf2e6f3af11119e6f659f37289726d970a4de78ae5ab912", size = 19987, upload-time = "2026-11-10T09:31:49.92Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/f6/f7/9ddea7d709c5a5467891496c8bfd20d28adb2252acbe21c9424bc1466b62/intersphinx_registry-0.2612.2.tar.gz", hash = "sha256:a5c9efa3d82854e23b930d78d86a158b1ae87a2ee4729e575f8fbcb8af4865e4", size = 20067, upload-time = "2026-12-02T13:16:02.315Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/be/ad/8ba6081006ab7b43fe9493d89533b6f6082edd750313f6bff648d73e167c/intersphinx_registry-0.2611.10-py2.py3-none-any.whl", hash = "sha256:a94256565e37ec85aa1d2f5ccf5560e03cc6465c56d637d83f547f89cb92dc79", size = 22113, upload-time = "2026-11-10T09:31:48.554Z" },
+    { url = "https://files.pythonhosted.org/packages/0d/91/77348d6e5e124d28ab0191e033eb49e7c7f88e805e8364e1368123f3f228/intersphinx_registry-0.2612.2-py2.py3-none-any.whl", hash = "sha256:a79ba02a25d3810c30340627b7a6211cd7ffa0d80e0cd2a909edd3161c31aed1", size = 22097, upload-time = "2026-12-02T13:16:01.243Z" },
 ]
 
 [[package]]
